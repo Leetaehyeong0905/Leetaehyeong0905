@@ -1,4 +1,5 @@
 ## Hi there 👋
+I am studying open source and github now!
 
 <!--
 **Leetaehyeong0905/Leetaehyeong0905** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
